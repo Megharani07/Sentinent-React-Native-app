@@ -1,1 +1,0 @@
-# Sentinent-React-Native-app
